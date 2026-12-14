@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="FileViewerHub Sample" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Sample Hiking Route</name>
+    <desc>A fictional hiking route with multiple track segments, waypoints, elevation data and timestamps. No real locations are used.</desc>
+    <time>2024-06-15T08:00:00Z</time>
+  </metadata>
+
+  <!-- Waypoints -->
+  <wpt lat="46.55470" lon="8.45750">
+    <ele>2341</ele>
+    <time>2024-06-15T08:00:00Z</time>
+    <name>Trailhead</name>
+    <desc>Fictional trailhead parking area</desc>
+    <sym>Trailhead</sym>
+  </wpt>
+  <wpt lat="46.56120" lon="8.46380">
+    <ele>2580</ele>
+    <time>2024-06-15T09:30:00Z</time>
+    <name>Viewpoint</name>
+    <desc>Scenic viewpoint overlooking the valley</desc>
+    <sym>Scenic Area</sym>
+  </wpt>
+  <wpt lat="46.56800" lon="8.47100">
+    <ele>2720</ele>
+    <time>2024-06-15T11:00:00Z</time>
+    <name>Summit</name>
+    <desc>Fictional mountain summit</desc>
+    <sym>Summit</sym>
+  </wpt>
+  <wpt lat="46.56200" lon="8.46500">
+    <ele>2480</ele>
+    <time>2024-06-15T12:30:00Z</time>
+    <name>Lunch Spot</name>
+    <desc>Rest area with a small lake</desc>
+    <sym>Campground</sym>
+  </wpt>
+
+  <!-- Track with two segments -->
+  <trk>
+    <name>Ascent to Summit</name>
+    <desc>Track from trailhead to summit via viewpoint</desc>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="46.55470" lon="8.45750"><ele>2341</ele><time>2024-06-15T08:00:00Z</time></trkpt>
+      <trkpt lat="46.55600" lon="8.45900"><ele>2380</ele><time>2024-06-15T08:15:00Z</time></trkpt>
+      <trkpt lat="46.55750" lon="8.46050"><ele>2420</ele><time>2024-06-15T08:30:00Z</time></trkpt>
+      <trkpt lat="46.55900" lon="8.46200"><ele>2470</ele><time>2024-06-15T08:45:00Z</time></trkpt>
+      <trkpt lat="46.56120" lon="8.46380"><ele>2580</ele><time>2024-06-15T09:30:00Z</time></trkpt>
+      <trkpt lat="46.56350" lon="8.46600"><ele>2620</ele><time>2024-06-15T10:00:00Z</time></trkpt>
+      <trkpt lat="46.56550" lon="8.46850"><ele>2670</ele><time>2024-06-15T10:30:00Z</time></trkpt>
+      <trkpt lat="46.56800" lon="8.47100"><ele>2720</ele><time>2024-06-15T11:00:00Z</time></trkpt>
+    </trkseg>
+    <trkseg>
+      <trkpt lat="46.56800" lon="8.47100"><ele>2720</ele><time>2024-06-15T11:15:00Z</time></trkpt>
+      <trkpt lat="46.56600" lon="8.46900"><ele>2650</ele><time>2024-06-15T11:45:00Z</time></trkpt>
+      <trkpt lat="46.56400" lon="8.46700"><ele>2580</ele><time>2024-06-15T12:00:00Z</time></trkpt>
+      <trkpt lat="46.56200" lon="8.46500"><ele>2480</ele><time>2024-06-15T12:30:00Z</time></trkpt>
+    </trkseg>
+  </trk>
+
+  <!-- Route -->
+  <rte>
+    <name>Descent Route</name>
+    <desc>Planned descent route from lunch spot back to trailhead</desc>
+    <number>1</number>
+    <rtept lat="46.56200" lon="8.46500"><name>Lunch Spot</name></rtept>
+    <rtept lat="46.56000" lon="8.46300"><name>Junction</name></rtept>
+    <rtept lat="46.55700" lon="8.46000"><name>Bridge</name></rtept>
+    <rtept lat="46.55470" lon="8.45750"><name>Trailhead</name></rtept>
+  </rte>
+</gpx>

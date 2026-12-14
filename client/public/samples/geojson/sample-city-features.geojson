@@ -1,0 +1,112 @@
+{
+  "type": "FeatureCollection",
+  "bbox": [8.455, 46.553, 8.475, 46.572],
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.4575, 46.5547]
+      },
+      "properties": {
+        "name": "Central Plaza",
+        "description": "Fictional city central plaza",
+        "category": "landmark",
+        "elevation": 2341,
+        "unicode_test": "Café — Überstraße 10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.4638, 46.5612]
+      },
+      "properties": {
+        "name": "North Station",
+        "category": "transport",
+        "elevation": 2580,
+        "null_property": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [8.4575, 46.5547],
+          [8.459, 46.556],
+          [8.461, 46.558],
+          [8.4638, 46.5612]
+        ]
+      },
+      "properties": {
+        "name": "Main Street",
+        "type": "road",
+        "lanes": 2,
+        "length_km": 1.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [8.455, 46.553],
+            [8.46, 46.553],
+            [8.46, 46.557],
+            [8.455, 46.557],
+            [8.455, 46.553]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "City Park",
+        "type": "park",
+        "area_sqm": 240000,
+        "open_hours": "06:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [8.465, 46.565],
+              [8.468, 46.565],
+              [8.468, 46.568],
+              [8.465, 46.568],
+              [8.465, 46.565]
+            ]
+          ],
+          [
+            [
+              [8.47, 46.569],
+              [8.473, 46.569],
+              [8.473, 46.571],
+              [8.47, 46.571],
+              [8.47, 46.569]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Industrial Zone",
+        "type": "industrial",
+        "zones": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "name": "Future Development Site",
+        "status": "planned",
+        "geometry_available": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Sample Property Map</name>
+    <description>A fictional property map with folder hierarchy, placemarks, a path, a polygon and ExtendedData. No real property data is used.</description>
+
+    <Style id="markerStyle">
+      <IconStyle>
+        <color>ff0000ff</color>
+        <scale>1.0</scale>
+      </IconStyle>
+    </Style>
+
+    <Style id="lineStyle">
+      <LineStyle>
+        <color>ffff0000</color>
+        <width>3</width>
+      </LineStyle>
+    </Style>
+
+    <Style id="polyStyle">
+      <LineStyle>
+        <color>ff00ff00</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>8000ff00</color>
+      </PolyStyle>
+    </Style>
+
+    <Folder>
+      <name>Properties</name>
+      <Placemark>
+        <name>Building A</name>
+        <description>Fictional office building</description>
+        <styleUrl>#markerStyle</styleUrl>
+        <Point>
+          <coordinates>8.45750,46.55470,0</coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="parcel_id"><value>FICTION-001</value></Data>
+          <Data name="area_sqm"><value>1200</value></Data>
+          <Data name="type"><value>commercial</value></Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Building B</name>
+        <description>Fictional residential building</description>
+        <styleUrl>#markerStyle</styleUrl>
+        <Point>
+          <coordinates>8.46380,46.56120,0</coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="parcel_id"><value>FICTION-002</value></Data>
+          <Data name="area_sqm"><value>850</value></Data>
+          <Data name="type"><value>residential</value></Data>
+        </ExtendedData>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>Boundaries</name>
+      <Placemark>
+        <name>Property Boundary</name>
+        <description>Fictional property boundary polygon</description>
+        <styleUrl>#polyStyle</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                8.45500,46.55300,0
+                8.46000,46.55300,0
+                8.46000,46.55700,0
+                8.45500,46.55700,0
+                8.45500,46.55300,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+        <ExtendedData>
+          <Data name="owner"><value>Fictional Owner</value></Data>
+          <Data name="zone"><value>mixed-use</value></Data>
+        </ExtendedData>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>Paths</name>
+      <Placemark>
+        <name>Access Road</name>
+        <description>Fictional access road between buildings</description>
+        <styleUrl>#lineStyle</styleUrl>
+        <LineString>
+          <coordinates>
+            8.45750,46.55470,0
+            8.45900,46.55600,0
+            8.46100,46.55800,0
+            8.46380,46.56120,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

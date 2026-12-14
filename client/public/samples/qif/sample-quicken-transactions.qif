@@ -1,0 +1,232 @@
+!Account
+NChecking Account
+TBank
+^
+!Type:Bank
+D07/01/2026
+T-42.18
+PDemo Market
+MFictional grocery sample
+LFood:Groceries
+C*
+^
+D07/02/2026
+T-1250.00
+PExample Property Mgmt
+MFictional rent payment
+LRent
+N1001
+C*
+^
+D07/03/2026
+T3500.00
+PSample Payroll Dept
+MFictional direct deposit
+LIncome:Salary
+C*
+^
+D07/05/2026
+T-89.99
+PExample Telecom Co
+MFictional phone bill
+LUtilities:Phone
+^
+D07/06/2026
+T-12.50
+PDemo Coffee Shop
+MFictional café sample
+LFood:Dining
+^
+D07/07/2026
+T0.75
+PInterest Payment
+MFictional interest earned
+LIncome:Interest
+^
+D07/08/2026
+T-35.00
+PExample Maintenance
+MFictional service fee
+LHome:Maintenance
+^
+D07/10/2026
+T-220.00
+PDemo Utilities Inc
+MFictional electric bill
+LUtilities:Electric
+C*
+^
+D07/12/2026
+T-56.78
+PDemo Gas Station
+MFictional fuel purchase
+LAuto:Fuel
+^
+D07/14/2026
+T-145.00
+PExample Insurance Co
+MFictional auto insurance
+LInsurance:Auto
+N1002
+C*
+^
+D07/15/2026
+T-28.99
+PDemo Bookstore
+MFictional book purchase
+LEntertainment:Books
+^
+D07/17/2026
+T1200.00
+PSample Freelance Inc
+MFictional payment for services
+LIncome:Freelance
+C*
+^
+D07/19/2026
+T-9.99
+PExample Streaming Co
+MFictional subscription
+LEntertainment:Streaming
+^
+D07/20/2026
+T-67.45
+PDemo Pharmacy
+MFictional prescription
+LHealth:Pharmacy
+^
+D07/22/2026
+T-210.00
+PExample Gym Membership
+MFictional annual fee
+LHealth:Fitness
+C*
+^
+D07/24/2026
+T-45.60
+PDemo Restaurant
+MFictional dinner sample
+LFood:Dining
+^
+D07/25/2026
+T2.30
+PInterest Payment
+MFictional interest earned
+LIncome:Interest
+^
+D07/26/2026
+T-19.95
+PExample Online Store
+MFictional online order
+LShopping:Online
+^
+D07/28/2026
+T-3.00
+PATM Withdrawal Fee
+MFictional ATM fee
+LBank:Fees
+^
+D07/30/2026
+T-100.00
+PDemo Split Transaction
+MFictional split sample
+LTransfer:Budget
+SFood:Groceries
+EWeekly groceries
+$-60.00
+SUtilities:Electric
+EMonthly bill
+$-40.00
+^
+!Type:Invst
+D07/15/2026
+NBuy
+YDEMO
+I50.00
+Q10
+T-500.00
+MFictional investment buy
+^
+D07/20/2026
+NDiv
+YDEMO
+I1.00
+Q10
+T10.00
+MFictional dividend
+^
+!Category
+NFood:Groceries
+DFictional grocery category
+EY
+^
+NFood:Dining
+DFictional dining category
+EY
+^
+NIncome:Salary
+DFictional salary income
+IY
+^
+NIncome:Interest
+DFictional interest income
+IY
+^
+NUtilities:Electric
+DFictional electricity category
+EY
+^
+NUtilities:Phone
+DFictional phone category
+EY
+^
+NRent
+DFictional rent category
+EY
+^
+NInsurance:Auto
+DFictional auto insurance category
+EY
+^
+NHealth:Pharmacy
+DFictional pharmacy category
+EY
+^
+NHealth:Fitness
+DFictional fitness category
+EY
+^
+NEntertainment:Books
+DFictional books category
+EY
+^
+NEntertainment:Streaming
+DFictional streaming category
+EY
+^
+NAuto:Fuel
+DFictional fuel category
+EY
+^
+NHome:Maintenance
+DFictional home maintenance category
+EY
+^
+NIncome:Freelance
+DFictional freelance income
+IY
+^
+NShopping:Online
+DFictional online shopping category
+EY
+^
+NBank:Fees
+DFictional bank fees category
+EY
+^
+NTransfer:Budget
+DFictional transfer category
+^
+!Type:Prices
+"DEMO",50.00,"07/15/2026"
+^

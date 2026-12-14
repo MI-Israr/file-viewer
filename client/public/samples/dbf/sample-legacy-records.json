@@ -1,0 +1,208 @@
+{
+  "fields": [
+    {
+      "name": "ID",
+      "type": "N",
+      "length": 5,
+      "decimals": 0
+    },
+    {
+      "name": "COMPANY",
+      "type": "C",
+      "length": 30,
+      "decimals": 0
+    },
+    {
+      "name": "CONTACT",
+      "type": "C",
+      "length": 25,
+      "decimals": 0
+    },
+    {
+      "name": "CITY",
+      "type": "C",
+      "length": 20,
+      "decimals": 0
+    },
+    {
+      "name": "BALANCE",
+      "type": "N",
+      "length": 10,
+      "decimals": 2
+    },
+    {
+      "name": "ACTIVE",
+      "type": "L",
+      "length": 1,
+      "decimals": 0
+    },
+    {
+      "name": "CREATED",
+      "type": "D",
+      "length": 8,
+      "decimals": 0
+    }
+  ],
+  "records": [
+    {
+      "ID": 1,
+      "COMPANY": "Northwind Traders",
+      "CONTACT": "Ana García",
+      "CITY": "Madrid",
+      "BALANCE": 1250.5,
+      "ACTIVE": true,
+      "CREATED": "20210115",
+      "deleted": false
+    },
+    {
+      "ID": 2,
+      "COMPANY": "Acme Widgets Ltd",
+      "CONTACT": "Jean Dupont",
+      "CITY": "Paris",
+      "BALANCE": 0,
+      "ACTIVE": true,
+      "CREATED": "20210203",
+      "deleted": false
+    },
+    {
+      "ID": 3,
+      "COMPANY": "Müller Bäckerei",
+      "CONTACT": "Klaus Müller",
+      "CITY": "München",
+      "BALANCE": 342.75,
+      "ACTIVE": true,
+      "CREATED": "20210310",
+      "deleted": false
+    },
+    {
+      "ID": 4,
+      "COMPANY": "Sunset Logistics",
+      "CONTACT": "Maria Rossi",
+      "CITY": "Milano",
+      "BALANCE": 9870,
+      "ACTIVE": false,
+      "CREATED": "20210422",
+      "deleted": false
+    },
+    {
+      "ID": 5,
+      "COMPANY": "Blue Ocean Imports",
+      "CONTACT": "José Silva",
+      "CITY": "Lisboa",
+      "BALANCE": 560.25,
+      "ACTIVE": true,
+      "CREATED": "20210505",
+      "deleted": false
+    },
+    {
+      "ID": 6,
+      "COMPANY": "",
+      "CONTACT": "",
+      "CITY": "",
+      "BALANCE": 0,
+      "ACTIVE": false,
+      "CREATED": "00000000",
+      "deleted": false
+    },
+    {
+      "ID": 7,
+      "COMPANY": "Old Supplier Co",
+      "CONTACT": "John Smith",
+      "CITY": "London",
+      "BALANCE": 999.99,
+      "ACTIVE": false,
+      "CREATED": "20191201",
+      "deleted": true
+    },
+    {
+      "ID": 8,
+      "COMPANY": "Café del Mar SA",
+      "CONTACT": "Lucía Fernández",
+      "CITY": "Barcelona",
+      "BALANCE": 2100.4,
+      "ACTIVE": true,
+      "CREATED": "20210618",
+      "deleted": false
+    },
+    {
+      "ID": 9,
+      "COMPANY": "Polski Handel Sp.",
+      "CONTACT": "Jan Kowalski",
+      "CITY": "Warszawa",
+      "BALANCE": 75,
+      "ACTIVE": true,
+      "CREATED": "20210702",
+      "deleted": false
+    },
+    {
+      "ID": 10,
+      "COMPANY": "Nordic Tools AB",
+      "CONTACT": "Erik Andersson",
+      "CITY": "Stockholm",
+      "BALANCE": 4300,
+      "ACTIVE": true,
+      "CREATED": "20210819",
+      "deleted": false
+    },
+    {
+      "ID": 11,
+      "COMPANY": "Slovakia Metals",
+      "CONTACT": "Peter Novák",
+      "CITY": "Bratislava",
+      "BALANCE": 0,
+      "ACTIVE": false,
+      "CREATED": "20210901",
+      "deleted": false
+    },
+    {
+      "ID": 12,
+      "COMPANY": "Hellenic Olive Oil",
+      "CONTACT": "Nikos Papadopoulos",
+      "CITY": "Athína",
+      "BALANCE": 1840.6,
+      "ACTIVE": true,
+      "CREATED": "20211012",
+      "deleted": false
+    },
+    {
+      "ID": 13,
+      "COMPANY": "České Stavebniny",
+      "CONTACT": "Tomáš Černý",
+      "CITY": "Praha",
+      "BALANCE": 612.3,
+      "ACTIVE": true,
+      "CREATED": "20211105",
+      "deleted": false
+    },
+    {
+      "ID": 14,
+      "COMPANY": "Türk Tekstil A.Ş.",
+      "CONTACT": "Ayşe Yılmaz",
+      "CITY": "İstanbul",
+      "BALANCE": 3250.8,
+      "ACTIVE": true,
+      "CREATED": "20211220",
+      "deleted": false
+    },
+    {
+      "ID": 15,
+      "COMPANY": "Magyar Kereskedelem",
+      "CONTACT": "Nagy Gábor",
+      "CITY": "Budapest",
+      "BALANCE": 488.15,
+      "ACTIVE": false,
+      "CREATED": "20220108",
+      "deleted": false
+    },
+    {
+      "ID": 16,
+      "COMPANY": "Emerald Isle Exports",
+      "CONTACT": "Seán O'Brien",
+      "CITY": "Baile Átha Cliath",
+      "BALANCE": 1500,
+      "ACTIVE": true,
+      "CREATED": "20220214",
+      "deleted": false
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?OFX OFXHEADER="200" VERSION="211" SECURITY="NONE" OLDFILEUID="NONE" NEWFILEUID="NONE"?>
+<OFX>
+  <SIGNONMSGSRSV1>
+    <SONRS>
+      <STATUS><CODE>0</CODE><SEVERITY>INFO</SEVERITY></STATUS>
+      <DTSERVER>20260731120000</DTSERVER>
+      <LANGUAGE>ENG</LANGUAGE>
+      <FI>
+        <ORG>Example Community Bank</ORG>
+        <FID>9999</FID>
+      </FI>
+    </SONRS>
+  </SIGNONMSGSRSV1>
+  <BANKMSGSRSV1>
+    <STMTTRNRS>
+      <TRNUID>20260731120000</TRNUID>
+      <STATUS><CODE>0</CODE><SEVERITY>INFO</SEVERITY></STATUS>
+      <STMTRS>
+        <CURDEF>USD</CURDEF>
+        <BANKACCTFROM>
+          <BANKID>000000000</BANKID>
+          <ACCTID>000045678901</ACCTID>
+          <ACCTTYPE>CHECKING</ACCTTYPE>
+        </BANKACCTFROM>
+        <BANKTRANLIST>
+          <DTSTART>20260701</DTSTART>
+          <DTEND>20260731</DTEND>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260701</DTPOSTED>
+          <TRNAMT>-55.20</TRNAMT>
+          <FITID>QFX-DEMO-0001</FITID>
+          <NAME>Demo Grocery Store</NAME>
+          <MEMO>Fictional weekly groceries</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260702</DTPOSTED>
+          <TRNAMT>-180.00</TRNAMT>
+          <FITID>QFX-DEMO-0002</FITID>
+          <NAME>Example Auto Lease</NAME>
+          <MEMO>Fictional car payment</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>CREDIT</TRNTYPE>
+          <DTPOSTED>20260703</DTPOSTED>
+          <TRNAMT>4200.00</TRNAMT>
+          <FITID>QFX-DEMO-0003</FITID>
+          <NAME>Sample Corp Payroll</NAME>
+          <MEMO>Fictional biweekly salary</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260705</DTPOSTED>
+          <TRNAMT>-14.95</TRNAMT>
+          <FITID>QFX-DEMO-0004</FITID>
+          <NAME>Demo Streaming Service</NAME>
+          <MEMO>Fictional monthly subscription</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260706</DTPOSTED>
+          <TRNAMT>-42.00</TRNAMT>
+          <FITID>QFX-DEMO-0005</FITID>
+          <NAME>Example Gas Station</NAME>
+          <MEMO>Fictional fuel</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>CREDIT</TRNTYPE>
+          <DTPOSTED>20260708</DTPOSTED>
+          <TRNAMT>1.50</TRNAMT>
+          <FITID>QFX-DEMO-0006</FITID>
+          <NAME>Interest Payment</NAME>
+          <MEMO>Fictional interest</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260710</DTPOSTED>
+          <TRNAMT>-220.00</TRNAMT>
+          <FITID>QFX-DEMO-0007</FITID>
+          <NAME>Demo Electric Co</NAME>
+          <MEMO>Fictional electricity bill</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260712</DTPOSTED>
+          <TRNAMT>-38.50</TRNAMT>
+          <FITID>QFX-DEMO-0008</FITID>
+          <NAME>Example Restaurant</NAME>
+          <MEMO>Fictional dinner out</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>CREDIT</TRNTYPE>
+          <DTPOSTED>20260714</DTPOSTED>
+          <TRNAMT>600.00</TRNAMT>
+          <FITID>QFX-DEMO-0009</FITID>
+          <NAME>Sample Side Gig</NAME>
+          <MEMO>Fictional freelance income</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260715</DTPOSTED>
+          <TRNAMT>-95.00</TRNAMT>
+          <FITID>QFX-DEMO-0010</FITID>
+          <NAME>Demo Phone Carrier</NAME>
+          <MEMO>Fictional mobile plan</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260717</DTPOSTED>
+          <TRNAMT>-12.00</TRNAMT>
+          <FITID>QFX-DEMO-0011</FITID>
+          <NAME>Example Coffee Shop</NAME>
+          <MEMO>Fictional coffee sample</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260719</DTPOSTED>
+          <TRNAMT>-165.00</TRNAMT>
+          <FITID>QFX-DEMO-0012</FITID>
+          <NAME>Demo Insurance Group</NAME>
+          <MEMO>Fictional home insurance</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260720</DTPOSTED>
+          <TRNAMT>-25.00</TRNAMT>
+          <FITID>QFX-DEMO-0013</FITID>
+          <NAME>Example Gym</NAME>
+          <MEMO>Fictional fitness membership</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>CREDIT</TRNTYPE>
+          <DTPOSTED>20260722</DTPOSTED>
+          <TRNAMT>0.95</TRNAMT>
+          <FITID>QFX-DEMO-0014</FITID>
+          <NAME>Interest Payment</NAME>
+          <MEMO>Fictional interest earned</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260724</DTPOSTED>
+          <TRNAMT>-48.75</TRNAMT>
+          <FITID>QFX-DEMO-0015</FITID>
+          <NAME>Demo Pharmacy</NAME>
+          <MEMO>Fictional health purchase</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260726</DTPOSTED>
+          <TRNAMT>-33.20</TRNAMT>
+          <FITID>QFX-DEMO-0016</FITID>
+          <NAME>Example Bookstore</NAME>
+          <MEMO>Fictional books</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260728</DTPOSTED>
+          <TRNAMT>-5.00</TRNAMT>
+          <FITID>QFX-DEMO-0017</FITID>
+          <NAME>ATM Withdrawal Fee</NAME>
+          <MEMO>Fictional ATM fee</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>CREDIT</TRNTYPE>
+          <DTPOSTED>20260729</DTPOSTED>
+          <TRNAMT>350.00</TRNAMT>
+          <FITID>QFX-DEMO-0018</FITID>
+          <NAME>Sample Transfer In</NAME>
+          <MEMO>Fictional transfer</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260730</DTPOSTED>
+          <TRNAMT>-72.00</TRNAMT>
+          <FITID>QFX-DEMO-0019</FITID>
+          <NAME>Demo Internet Provider</NAME>
+          <MEMO>Fictional broadband bill</MEMO>
+        </STMTTRN>
+        <STMTTRN>
+          <TRNTYPE>DEBIT</TRNTYPE>
+          <DTPOSTED>20260731</DTPOSTED>
+          <TRNAMT>-18.00</TRNAMT>
+          <FITID>QFX-DEMO-0020</FITID>
+          <NAME>Example Parking Garage</NAME>
+          <MEMO>Fictional parking</MEMO>
+        </STMTTRN>
+        </BANKTRANLIST>
+        <LEDGERBAL>
+          <BALAMT>9842.15</BALAMT>
+          <DTASOF>20260731</DTASOF>
+        </LEDGERBAL>
+        <AVAILBAL>
+          <BALAMT>9842.15</BALAMT>
+          <DTASOF>20260731</DTASOF>
+        </AVAILBAL>
+      </STMTRS>
+    </STMTTRNRS>
+  </BANKMSGSRSV1>
+</OFX>

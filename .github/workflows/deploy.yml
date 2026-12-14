@@ -1,0 +1,108 @@
+name: Deploy Next.js to Hostinger VPS
+
+on:
+  push:
+    branches:
+      - main
+  # Lets a deploy be re-run from the Actions tab without an empty commit.
+  workflow_dispatch:
+
+# Two pushes to main close together would otherwise build on the VPS at the
+# same time, doubling memory use on a box that is also serving the live site.
+# The second deploy waits for the first instead.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+
+    steps:
+      # No checkout step: the build happens on the VPS from its own clone, so
+      # the runner never needs the code.
+      - name: Deploy to VPS via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        env:
+          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+        with:
+          host: 167.88.43.163
+          username: root
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: 22
+          envs: SENTRY_AUTH_TOKEN
+          # The action's default is 10m, and it kills the session when that
+          # runs out ("Run Command Timeout"), mid-build. That was the stall.
+          command_timeout: 45m
+          script: |
+            set -e
+
+            export NVM_DIR="$HOME/.nvm"
+            [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+
+            cd /var/www/online-file-viewer
+
+            # What the build has to work with. If a deploy is slow, check
+            # these first: a build starved of RAM swaps and looks "stuck".
+            echo "== VPS resources =="
+            nproc
+            free -m
+            df -h /var/www
+
+            # A deploy killed by a timeout can leave its build running, still
+            # holding memory, and the next deploy then competes with it. The
+            # [n] keeps this pattern from matching this script's own text.
+            pkill -f "online-file-viewer/client/node_modules/.bin/[n]ext build" || true
+
+            # 1. Sync with GitHub, discarding any changes made on the server.
+            git fetch origin main
+            git reset --hard origin/main
+
+            cd client
+
+            # 2. Dependencies. --legacy-peer-deps for the React 19 peer
+            # conflicts; audit and fund only add a network round trip here.
+            SECONDS=0
+            npm install --legacy-peer-deps --no-audit --no-fund
+            echo "npm install took ${SECONDS}s"
+
+            # 3. Build BESIDE the live build, not over it. The site keeps
+            # serving the current .next the whole time, and a failed build
+            # changes nothing. (Deleting .next first used to take the site
+            # down for the length of the build, and leave it down if the
+            # build failed.)
+            rm -rf .next-build .next-prev
+            SECONDS=0
+            if ! timeout --signal=TERM --kill-after=30s 35m \
+              env SENTRY_AUTH_TOKEN="$SENTRY_AUTH_TOKEN" \
+              NEXT_BUILD_DIR=.next-build \
+              npm run build; then
+
+              echo "Build failed or exceeded 35 minutes after ${SECONDS}s."
+              echo "The live .next build has not been replaced."
+              rm -rf .next-build
+              exit 1
+            fi
+            echo "Build took ${SECONDS}s"
+
+            # 4. Swap the new build in and restart. The renames are instant,
+            # so the gap is only the restart itself. The previous build is
+            # kept as .next-prev until the next deploy, for rollback.
+            [ -d .next ] && mv .next .next-prev
+            mv .next-build .next
+            pm2 restart fileviewerhub
+
+            # 5. If the new build will not stay up, put the old one back.
+            sleep 10
+            STATUS=$(pm2 jlist | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const p=JSON.parse(s).find(x=>x.name==="fileviewerhub");console.log(p?p.pm2_env.status:"missing")})')
+            if [ "$STATUS" != "online" ]; then
+              echo "fileviewerhub is '$STATUS' after restart; rolling back to the previous build."
+              if [ -d .next-prev ]; then
+                rm -rf .next
+                mv .next-prev .next
+                pm2 restart fileviewerhub
+              fi
+              exit 1
+            fi
+            echo "Deployed. fileviewerhub is online."
