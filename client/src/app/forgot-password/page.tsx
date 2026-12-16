@@ -34,9 +34,6 @@ export default function ForgotPasswordPage() {
       },
     );
     setBusy(false);
-
-    // Always report success: telling a stranger whether an address has an
-    // account here would leak who our users are.
     if (resetError && resetError.status !== 400) {
       setError(resetError.message);
       return;
