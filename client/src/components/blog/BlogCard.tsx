@@ -1,8 +1,3 @@
-/**
- * BlogCard: a single article card for the blog grid and featured/latest
- * sections. Uses crawlable Next.js links (no JS-only click handlers).
- */
-
 import Link from "next/link";
 import { MdChevronRight } from "react-icons/md";
 import BlogImage from "./BlogImage";

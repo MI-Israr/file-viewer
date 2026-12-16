@@ -3,20 +3,7 @@
 import { useEffect, useState } from "react";
 import { MdWarningAmber, MdLogout } from "react-icons/md";
 
-/**
- * The banner shown while an admin is signed in as somebody else.
- *
- * Deliberately loud, fixed to the top of every page, and not dismissible.
- * The failure mode this prevents is the whole reason it exists: an admin
- * forgetting they are impersonating, then saving a file, deleting something,
- * or replying to support as that person. An impersonated session that looks
- * identical to a real one is how that happens.
- *
- * It reads a non-httpOnly cookie set by /auth/impersonate. That cookie
- * carries no authority — it is a label, not a credential — so making it
- * readable costs nothing. Deleting it hides the warning but changes no
- * permission, and the session underneath is still an ordinary user session.
- */
+
 
 const COOKIE = "fvh_impersonating";
 

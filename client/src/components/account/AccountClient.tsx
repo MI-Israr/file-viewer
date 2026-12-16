@@ -117,11 +117,6 @@ export default function AccountClient({
     );
   };
 
-  /**
-   * Re-open a file in its viewer. Prefers the copy on this device, falls
-   * back to the account copy, and otherwise sends the user to the viewer to
-   * pick the file again.
-   */
   const handleOpen = async (record: FileRecord) => {
     setBusyId(record.id);
     setError(null);
@@ -147,7 +142,6 @@ export default function AccountClient({
         return;
       }
 
-      // Metadata-only entry: open the viewer so the user can pick the file.
       router.push(record.viewerSlug);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Could not open the file.");

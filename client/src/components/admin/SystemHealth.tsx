@@ -9,13 +9,6 @@ import {
   MdRefresh,
 } from "react-icons/md";
 
-/**
- * System health.
- *
- * Reports what actually happened when each dependency was used, not what is
- * configured. During an incident "Supabase: configured" tells you nothing;
- * "query failed after 8s" tells you everything.
- */
 
 type Status = "ok" | "degraded" | "down" | "not-configured";
 

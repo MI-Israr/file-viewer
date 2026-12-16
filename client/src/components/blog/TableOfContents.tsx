@@ -1,10 +1,5 @@
 "use client";
 
-/**
- * TableOfContents: collapsible TOC generated from H2 headings. Uses native
- * <details>/<summary> so it works without JavaScript. Anchor links are
- * crawlable and keyboard accessible.
- */
 
 import { useEffect, useState } from "react";
 

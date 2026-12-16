@@ -11,14 +11,7 @@ import {
   MdWarningAmber,
 } from "react-icons/md";
 
-/**
- * Suspend, restore, promote, delete, impersonate.
- *
- * Every destructive or privileged action goes through a confirmation that
- * requires typing the account's email. That is not security — the caller is
- * already an admin — it is protection against the realistic failure, which
- * is acting on the wrong row in a table of similar-looking accounts.
- */
+
 
 export interface AdminUserRow {
   id: string;

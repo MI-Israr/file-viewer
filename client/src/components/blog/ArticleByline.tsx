@@ -1,8 +1,3 @@
-/**
- * ArticleByline: organization author, published/updated dates and tested
- * platforms. Uses FileViewerHub as the visible author (linked to /about).
- */
-
 import Link from "next/link";
 
 import type { BlogArticleSummary } from "@/lib/blog/blogTypes";

@@ -1,10 +1,4 @@
 "use client";
-
-/**
- * ViewerGuidesSection: displays relevant published guides on viewer pages.
- * Resolves guides via passed props or hides itself when no guides are provided.
- */
-
 import Link from "next/link";
 import type { BlogArticleSummary } from "@/lib/blog/blogTypes";
 import { formatDisplayDate } from "@/lib/blog/blogHelpers";

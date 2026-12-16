@@ -1,8 +1,3 @@
-/**
- * ArticleViewerCTA: reusable call-to-action linking an article to its primary
- * viewer. Resolves viewer name, route, icon and description from the registry.
- */
-
 import Link from "next/link";
 import { MdChevronRight } from "react-icons/md";
 import { VIEWER_ICONS } from "@/config/viewerRegistry";

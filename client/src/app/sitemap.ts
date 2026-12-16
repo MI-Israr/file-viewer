@@ -4,8 +4,6 @@ import { getLiveCategories, getLiveViewers } from "@/config/viewerRegistry";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = "https://fileviewerhub.com";
-
-  // Published blog articles (drafts/review are excluded by the loader).
   const publishedPosts = getPublishedPosts();
   const blogArticleEntries: MetadataRoute.Sitemap = publishedPosts.map(
     (post) => ({
@@ -15,8 +13,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     }),
   );
-
-  // Category Hub entries dynamically derived from canonical categories
   const categoryEntries: MetadataRoute.Sitemap = [
     {
       url: `${baseUrl}/categories`,

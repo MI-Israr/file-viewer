@@ -3,14 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { MdRefresh, MdInfoOutline } from "react-icons/md";
 
-/**
- * Everything the events pipeline makes answerable.
- *
- * The figures here cover ALL visitors, not just signed-in ones, which is the
- * distinction that made the earlier dashboard misleading: file history only
- * exists for accounts, and on a site that needs no signup that is a small
- * minority of real usage.
- */
+
 
 interface ViewerStat {
   viewer_id: string;

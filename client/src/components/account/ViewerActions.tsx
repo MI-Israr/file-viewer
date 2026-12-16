@@ -14,17 +14,6 @@ import {
 } from "react-icons/md";
 import { useViewerSession, type SaveTarget } from "@/context/ViewerSessionContext";
 
-/**
- * Save + Embed controls for an open file.
- *
- * `toolbar` sits in the viewer's top bar next to Download, which is where
- * these belong — the earlier floating dock overlapped the support chat
- * bubble in the bottom-right corner.
- *
- * `floating` is the fallback for the few dashboards that do not use
- * ViewerShell (comic, XPS, notebook). It renders only when no toolbar has
- * registered, and sits bottom-left to stay clear of the chat widget.
- */
 export default function ViewerActions({
   variant = "toolbar",
 }: {
@@ -44,9 +33,6 @@ export default function ViewerActions({
     return registerToolbar();
   }, [isToolbar, registerToolbar]);
 
-  // The toolbar registers in an effect, which runs after paint. Without a
-  // short grace period the fallback would flash on screen for one frame on
-  // every viewer that does have a toolbar.
   const [fallbackReady, setFallbackReady] = useState(false);
   useEffect(() => {
     if (isToolbar) return;

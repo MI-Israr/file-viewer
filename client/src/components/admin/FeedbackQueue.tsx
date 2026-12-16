@@ -3,13 +3,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { MdRefresh, MdPerson, MdPublic, MdDownload } from "react-icons/md";
 
-/**
- * The feedback backlog.
- *
- * Triage only: a status and a private note. Deliberately not a conversation
- * — feedback promises no reply, and adding a reply box here would create an
- * expectation the product does not meet.
- */
 
 interface Item {
   id: string;

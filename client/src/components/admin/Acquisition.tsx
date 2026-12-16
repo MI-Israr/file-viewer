@@ -3,19 +3,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { MdRefresh, MdInfoOutline } from "react-icons/md";
 
-/**
- * Traffic sources and search performance.
- *
- * Both come from Google, which is a deliberate choice rather than a
- * shortcut: referrer and campaign attribution is a genuinely hard problem
- * that GA has solved, and Search Console impressions do not exist anywhere
- * else at all. Reconstructing either from our own events would produce
- * numbers nobody should trust.
- *
- * The cost is that this panel needs credentials the rest of the dashboard
- * does not, so it explains exactly what to set rather than showing an empty
- * table.
- */
 
 interface Status {
   credentials: boolean;

@@ -4,19 +4,6 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { MdRefresh, MdWarningAmber, MdCheckCircle } from "react-icons/md";
 
-/**
- * Content health, not a CMS.
- *
- * Everything shown is derived from the viewer registry and the blog loader,
- * which are the sources of truth. Editing content still happens in the repo,
- * deliberately: a database copy of the registry would drift from the code
- * that actually routes files, and then the dashboard would be lying.
- *
- * What this is for is the class of problem that is invisible until a visitor
- * hits it — a live viewer whose sample file has been deleted, an article with
- * no description, a viewer nobody has written a guide for.
- */
-
 interface ViewerRow {
   id: string;
   name: string;

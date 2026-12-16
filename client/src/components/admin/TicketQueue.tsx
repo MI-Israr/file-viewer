@@ -9,15 +9,6 @@ import {
   MdExpandMore,
 } from "react-icons/md";
 
-/**
- * The support queue.
- *
- * Replying here is the other half of the assistant: the bot raises a ticket
- * when it cannot answer, and the reply typed in this screen appears in the
- * visitor's chat widget. For an anonymous visitor that is the only channel
- * they have, since no email is sent from this deployment.
- */
-
 interface Reply {
   from: "admin" | "customer";
   content: string;

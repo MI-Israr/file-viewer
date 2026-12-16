@@ -1,10 +1,4 @@
 "use client";
-
-/**
- * BlogCategoryFilters: topic filter buttons for /blog. Client-side filtering
- * only — all article links remain present in server-rendered HTML.
- */
-
 import { BLOG_TOPIC_FILTERS } from "@/lib/blog/blogHelpers";
 import CategoryFilterPill from "@/components/shared/CategoryFilterPill";
 

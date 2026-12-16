@@ -48,18 +48,9 @@ export const metadata: Metadata = {
   },
 };
 
-// Developer information — configurable values.
-// When the real developer name is supplied, set DEVELOPER_NAME and optional
-// public profile URLs below. Until then the page uses neutral wording and
-// no Person entity is emitted in the structured data.
 const DEVELOPER_NAME = "Muhammad Israr"; // e.g. "Jane Doe"
 const DEVELOPER_ROLE = "Developer & Technical Maintainer";
 const DEVELOPER_LINKS: { label: string; url: string }[] = [
-  // Only add real, public profile URLs here.
-  // { label: "LinkedIn", url: "https://www.linkedin.com/in/..." },
-  // { label: "GitHub", url: "https://github.com/..." },
-  // { label: "Portfolio", url: "https://..." },
-  // { label: "Fiverr", url: "https://www.fiverr.com/..." },
 ];
 
 const hasDeveloperName = DEVELOPER_NAME.trim().length > 0;

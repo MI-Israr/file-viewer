@@ -18,7 +18,6 @@ import { formatBytes, formatWhen } from "./AccountClient";
 
 interface FileRecordCardProps {
   record: FileRecord;
-  /** Whether this device holds a local copy of the bytes. */
   hasLocalCopy: boolean;
   busy: boolean;
   onOpen: () => void;
@@ -71,14 +70,12 @@ export default function FileRecordCard({
 
   return (
     <li className="flex flex-wrap items-center gap-3 p-3 md:p-4 rounded-xl border border-outline-variant/30 bg-surface-container-low hover:border-outline-variant/60 transition-colors">
-      {/* Icon */}
       <div className="w-10 h-10 shrink-0 rounded-lg bg-surface-container flex items-center justify-center text-primary text-xl">
         {icon ?? <span className="text-xs font-mono uppercase">
           {(record.extension || "?").slice(0, 4)}
         </span>}
       </div>
 
-      {/* Identity */}
       <div className="min-w-0 flex-1">
         <p
           className="text-sm font-semibold text-on-surface truncate"

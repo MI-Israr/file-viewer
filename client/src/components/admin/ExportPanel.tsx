@@ -2,13 +2,6 @@
 
 import { MdDownload } from "react-icons/md";
 
-/**
- * CSV exports.
- *
- * Plain links rather than fetch-and-save: the browser handles the download,
- * the Content-Disposition header names the file, and nothing has to be held
- * in memory on the client.
- */
 
 const DATASETS: Array<{ id: string; label: string; note?: string }> = [
   { id: "viewers", label: "Viewer analytics" },

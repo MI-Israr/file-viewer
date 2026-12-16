@@ -1,8 +1,3 @@
-/**
- * ArticleHeader: category, H1, description/direct answer for an article page.
- * Server component — no client interactivity needed.
- */
-
 import type { BlogArticleSummary } from "@/lib/blog/blogTypes";
 import { articleTypeLabel } from "@/lib/blog/blogHelpers";
 

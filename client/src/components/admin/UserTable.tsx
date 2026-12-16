@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { MdRefresh } from "react-icons/md";
 import UserActions from "./UserActions";
 
-/** Registered users, with the per-account figures the dashboard asked for. */
 
 interface AdminUser {
   id: string;

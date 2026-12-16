@@ -4,17 +4,6 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { MdInfoOutline, MdRefresh } from "react-icons/md";
 
-/**
- * The dashboard overview.
- *
- * Only shows figures that come from data this app actually stores. The rest
- * of the requested dashboard (viewer clicks, searches, blog reads, traffic
- * sources, performance, browser breakdowns) needs an events pipeline that
- * does not exist yet, and those panels are listed as pending rather than
- * rendered as zeros — a chart reading "0 searches" would be read as "nobody
- * searches", which is false and worse than an honest gap.
- */
-
 interface Overview {
   users_total: number;
   users_today: number;

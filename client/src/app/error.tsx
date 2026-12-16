@@ -14,7 +14,6 @@ export default function Error({
   reset: () => void;
 }) {
   useEffect(() => {
-    // Log exception to Sentry silently on error boundary catch
     Sentry.captureException(error);
   }, [error]);
 

@@ -1,8 +1,4 @@
-/* ------------------------------------------------------------------ */
-/*  IPYNB Viewer constants and configurable safety limits              */
-/* ------------------------------------------------------------------ */
 
-/** Maximum file size before showing a memory warning (50 MB). */
 export const MAX_FILE_SIZE_BYTES = 50 * 1024 * 1024;
 
 /** Maximum file size before hard rejection (100 MB). */
@@ -52,11 +48,6 @@ export const RECOGNIZED_OUTPUT_TYPES: string[] = [
   "display_data",
   "error",
 ];
-
-/**
- * Safe MIME types that are allowed for rendering.
- * Keys are the MIME type, values describe how they are rendered.
- */
 export const SAFE_MIME_TYPES: Record<
   string,
   "image" | "text" | "markdown" | "json" | "html" | "svg" | "blocked"

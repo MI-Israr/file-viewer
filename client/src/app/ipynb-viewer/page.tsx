@@ -271,7 +271,6 @@ export default function IpynbViewerPage() {
         mimeType: "application/x-ipynb+json",
       }}
     >
-      {/* What is an IPYNB file? */}
       <section
         id="what-is-ipynb"
         className="py-[36px] md:py-12 bg-surface border-b border-outline-variant/10"
@@ -307,7 +306,6 @@ export default function IpynbViewerPage() {
         </div>
       </section>
 
-      {/* Features */}
       <section
         id="features"
         className="py-[36px] md:py-12 bg-surface-container-low border-b border-outline-variant/10"
@@ -376,7 +374,6 @@ export default function IpynbViewerPage() {
         </div>
       </section>
 
-      {/* What you can view */}
       <section
         id="what-you-can-view"
         className="py-[36px] md:py-12 bg-surface border-b border-outline-variant/10"
@@ -394,7 +391,6 @@ export default function IpynbViewerPage() {
         </div>
       </section>
 
-      {/* IPYNB vs Python, Markdown and HTML */}
       <section
         id="ipynb-vs-python"
         className="py-[36px] md:py-12 bg-surface-container-low border-b border-outline-variant/10"
@@ -463,7 +459,6 @@ export default function IpynbViewerPage() {
         </div>
       </section>
 
-      {/* Open without Jupyter */}
       <section
         id="without-jupyter"
         className="py-[36px] md:py-12 bg-surface border-b border-outline-variant/10"
@@ -494,7 +489,6 @@ export default function IpynbViewerPage() {
         </div>
       </section>
 
-      {/* Programs that open IPYNB files */}
       <section
         id="programs"
         className="py-[36px] md:py-12 bg-surface-container-low border-b border-outline-variant/10"
@@ -517,7 +511,6 @@ export default function IpynbViewerPage() {
         </div>
       </section>
 
-      {/* Is it safe to open an IPYNB file online? */}
       <section
         id="is-safe"
         className="py-[36px] md:py-12 bg-surface border-b border-outline-variant/10"

@@ -16,11 +16,6 @@ const inputClass =
 const socialButtonClass =
   "w-full flex items-center justify-center gap-3 px-lg py-md border border-auth-border rounded-xl bg-auth-card text-auth-text font-button-text text-button-text hover:bg-surface-container-low/50 transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed";
 
-/**
- * Only allow same-origin, path-only redirects. Without this an attacker
- * could hand out /login?next=https://evil.example and have us bounce a
- * freshly signed-in user off-site.
- */
 function safeNextPath(raw: string | null): string {
   if (!raw) return "/account";
   if (!raw.startsWith("/") || raw.startsWith("//")) return "/account";

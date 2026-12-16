@@ -1,8 +1,3 @@
-/**
- * Lightweight breadcrumb for blog pages. Renders plain text for the category
- * (no category route in the initial release) and Next.js Links for Home/Blog.
- */
-
 import Link from "next/link";
 import { MdChevronRight } from "react-icons/md";
 

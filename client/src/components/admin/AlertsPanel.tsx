@@ -10,13 +10,6 @@ import {
   MdRefresh,
 } from "react-icons/md";
 
-/**
- * Open alerts.
- *
- * Conditions are evaluated whenever this loads, so what is shown is current
- * rather than whatever the last cron run found. The cron job exists only to
- * notify when nobody is looking at the dashboard.
- */
 
 interface Alert {
   id: number;

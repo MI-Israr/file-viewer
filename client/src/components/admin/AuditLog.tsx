@@ -3,15 +3,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { MdRefresh } from "react-icons/md";
 
-/**
- * Who did what.
- *
- * Read-only, and the table grants nobody UPDATE or DELETE: an audit log that
- * can be edited is not an audit log. `via` records whether the admin
- * qualified through their role or the break-glass env allowlist, which is
- * worth knowing after the fact.
- */
-
 interface Entry {
   id: number;
   admin_email: string | null;

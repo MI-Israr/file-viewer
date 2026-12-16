@@ -1,9 +1,3 @@
-/* ------------------------------------------------------------------ */
-/*  IPYNB Parser Web Worker                                            */
-/*  Parses notebook JSON off the main thread.                          */
-/*  File contents never leave the browser.                             */
-/* ------------------------------------------------------------------ */
-
 import { parseNotebook } from "../utils/parseNotebook";
 import type {
   IpynbParseResult,
@@ -82,12 +76,10 @@ function parseTextInternal(
   try {
     sendProgress("parsing", 50);
 
-    // Parse and validate the notebook
     const notebook = parseNotebook(text);
 
     sendProgress("normalizing", 80);
 
-    // Compute summary statistics
     const summary = computeSummary(notebook, fileName, fileSize, startTime);
 
     sendProgress("validating", 95);

@@ -1,8 +1,3 @@
-/**
- * ArticleSources: renders external source links with descriptive titles.
- * Uses rel="noopener noreferrer"; nofollow is not applied automatically.
- */
-
 import type { BlogSource } from "@/lib/blog/blogTypes";
 
 interface ArticleSourcesProps {
